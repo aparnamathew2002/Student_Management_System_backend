@@ -1,0 +1,23 @@
+{
+  "all-students": [
+    {
+      "name": "Anu j",
+      "rollNo": "2",
+      "course": "analytics",
+      "teacher": "anju",
+      "id": 1,
+      "marks": "65",
+      "attendance": "90"
+    }
+  ],
+  "teachers": [
+    {
+      "name": "sabitha",
+      "subject": "ds",
+      "email": "sabitha@gmail.com",
+      "phone": "2546145879",
+      "id": 1
+    }
+  ],
+  "admin": []
+}
